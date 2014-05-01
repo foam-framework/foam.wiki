@@ -48,3 +48,8 @@ Oct 29
    * [Ontologies and Knowledge Sharing](http://artint.info/html/ArtInt_316.html)
    * [Description Logic](http://en.wikipedia.org/wiki/Description_logic)
    * [Ontology Language](http://en.wikipedia.org/wiki/Ontology_language)
+
+## 2014
+
+May 1
+  * [Visual Programming Languages](http://blog.interfacevision.com/design/design-visual-progarmming-languages-snapshots/)
