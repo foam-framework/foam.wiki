@@ -4,4 +4,4 @@
 
 [Link Log](LinkLog)
 
-[Templates][Templates]
+[Templates](Templates)
