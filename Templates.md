@@ -368,8 +368,8 @@ JSP's.
 
 
 ## References:
-JSP's: http://www.oracle.com/technetwork/java/javaee/jsp/index.html
+[JSP's](http://www.oracle.com/technetwork/java/javaee/jsp/index.html)
 
-Books on JSP's: http://www.amazon.com/s/ref=nb_sb_noss_2?url=search-alias%3Dstripbooks&field-keywords=java%20server%20pages
+[Books on JSP's](http://www.amazon.com/s/ref=nb_sb_noss_2?url=search-alias%3Dstripbooks&field-keywords=java%20server%20pages)
 
-Mustache: http://mustache.github.io/
+[Mustache](http://mustache.github.io/)
