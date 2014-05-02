@@ -54,4 +54,5 @@ Oct 29
 May 1
   * [Visual Programming Languages](http://blog.interfacevision.com/design/design-visual-progarmming-languages-snapshots/)
 May 2
-  * [Web Best Practices](https://developers.google.com/web/fundamentals/)
+  * [Web Fundamentals - A handbook for best practices](https://developers.google.com/web/fundamentals/)
+  
