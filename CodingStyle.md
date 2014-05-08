@@ -3,7 +3,7 @@ FOAM Coding Style Guidelines
 ## Spacing & Indentation
 The FOAM indentation style has only an 'interm' status because it is not the intent
 that FOAM code be formatted by hand.  It doesn't make anymore sense to have a FOAM
-coding style than it does to have an .xsl (Excel Spreadhsheet) coding style.  In both
+coding style than it does to have an .xsl (Excel Spreadsheet) coding style.  In both
 cases, it should be the responsibility of the tool to properly create and format the
 file.  If one developer prefers to view the FOAM code formatted with a particular tab width,
 while another prefers another, this is just a characteristic of the view, just
@@ -45,11 +45,12 @@ This is so that type information can be easily searched via DAO queries, made
 available and searchable in the FOAM Modeller, and be used for type-checking.
 
 ## Naming
-Model names should be capitalized camelCase. Ex. Model, Photo, EMail
-Acronyms should have all letters capitalized: Ex. DAO
-Properties should start with a lower-case character and be camelCase. Ex. parent, firstName
-Non-public properties and methods can end with an underscore ('_'). Ex. listeners_
-Use NAMES_LIKE_THIS for constant values.
+
+* Model names should be capitalized camelCase. Ex. `Model`, `Photo`, `EMail`.
+* Acronyms should have all letters capitalized: Ex. `DAO`
+* Properties should start with a lower-case character and be camelCase. Ex. `parent`, `firstName`
+* Non-public properties and methods can end with an underscore (`_`). Ex. `listeners_`
+* Use `NAMES_LIKE_THIS` for constant values.
 
 ## Modelling
 All code should be modelled rather than created as conventional JS prototypes.
@@ -58,7 +59,7 @@ converted.
 
 Provide property labels when the default labelization of the property name will not be helpful or attractive to users.
 
-If a model has more properties than can be effectively displayed in a TableView, then define its 'tableProperties' to select the most important fields.
+If a model has more properties than can be effectively displayed in a `TableView`, then define its `tableProperties` to select the most important fields.
 
 ## Line Length
 Line lengths should be 80 characters or less, except for embedded data, like templates or sprites, or when modifying the code to make it fit in less than 80 characters would actually makes it less readable.
