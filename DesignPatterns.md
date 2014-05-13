@@ -6,7 +6,8 @@ This document highlights where common design patterns are used in FOAM.
 
 ## Strategy
 
-The various implementations of the Sink interface implement the Strategy pattern.
+The Sink ({put, remove, error, eof}) and the MDAO Index interfaces are uses of the Strategy pattern.
+(DAO's, parsers, Actions, Views, are also uses of the Strategy pattern, but since they're also uses of other patterns which are specialized versions of the Strategy pattern, they're listed under those patterns instead.) 
 
 ## Proxy
 
@@ -43,8 +44,7 @@ The create() method of every Model is a factory method for creating objects of t
 NullDAO is a NullObject implementation of the DAO interface.  It is a DAO which stores nothing and does nothing.
 
 ## Flyweight
-
-## State
+MDAO Indices are flyweights.  This gives the advantage of OO polymorphism without the overhead of having to build an object for every node in an MDAO tree.
 
 ## Facade
 The EasyDAO model is a textbook example of Facade.  It makes it easy to create a decorated DAO
@@ -54,3 +54,15 @@ The builder pattern is used for building complex objects, or composite objects, 
 
 ## Prototype
 Given that Javascript is a prototype-based OO language, prototypes are used as a replacement for classes in traditional class-based OO languages.  The Model.getPrototype() method returns the prototype created for a Model.  Also, any Modelled object can be used as a prototype by calling the .clone() method to create a copy.
+
+## MVC
+### Models
+FOAM/JS is an MVC Framework, so almost everything in FOAM relates to the Model View Controller pattern in one way or another.
+DAO's are Models for storing collections of objects (for use with DAOController, DAOListView or custom controllers and Views).
+Modelled objects are Observable, so are themselves suitable Models (say, when used with a DetailView).
+Individual Modeleld object properties implement the Value interface so can serve as the Models for single-field Views like TextFieldView.
+### Views
+FOAM has two View hierarchies: Views, which all extend from AbstractView, and Canvas Views, or CViews, which all extend from CView.
+### Controllers
+A unique feature of FOAM is its support for reusable collection-level Controllers (ie. DAOController or ThreePaneController).
+FOAM is unusual in that it implements MVC pattern across at all three levels: collections of objects, individual objects, and single properties of individual objects.
