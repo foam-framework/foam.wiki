@@ -5,3 +5,5 @@
 [Link Log](LinkLog)
 
 [Templates](Templates)
+
+[DesignPatterns](Design Patterns)
