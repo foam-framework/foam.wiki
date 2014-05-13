@@ -7,3 +7,5 @@
 [Templates](Templates)
 
 [Design Patterns](DesignPatterns)
+
+[UI Tests](UI Tests)
