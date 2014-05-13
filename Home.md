@@ -6,4 +6,4 @@
 
 [Templates](Templates)
 
-[DesignPatterns](Design Patterns)
+[Design Patterns](DesignPatterns)
