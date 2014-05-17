@@ -9,3 +9,9 @@
 [Design Patterns](DesignPatterns)
 
 [UI Tests](UI Tests)
+
+[FOAM Compared To Backbone](ComparedToBackbone)
+
+[FOAM Compared To Angular](ComparedToAngular)
+
+[FOAM Compared To Polymer](ComparedToPolymer)
