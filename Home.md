@@ -15,3 +15,6 @@
 [FOAM Compared To Angular](ComparedToAngular)
 
 [FOAM Compared To Polymer](ComparedToPolymer)
+
+[FOAM Compared To Enterprise Java Beans](ComparedToEJB)
+
