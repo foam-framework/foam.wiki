@@ -7,8 +7,8 @@ immune to positive advancement as templating systems.  Most templating
 systems have not advanced beyond 60's-era macro processing systems;
 favouring 'partials' instead of procedures or methods as a method of
 reuse, maps of key-value pairs instead of sturctures or objects, and
-cryptic single-character control characters like #, /, !, &, %, $,
-etc., instead of modern if's and for loops.  Modern methods for
+cryptic single-character control characters like `#`, `/`, `!`, `&`, `%`, `$`,
+etc., instead of modern `if`s and `for` loops.  Modern methods for
 structuring code for reusability and maintainability, such as
 encapsulation, polymorphism, inheritance, and composition, are
 ususally completely absent.
@@ -26,40 +26,44 @@ maintainable, and offer improved developer productivity.
 
 FOAM's template system uses the standard Java Server
 Pages (JSP) template format, with the exception that code segments are
-expressed in Javascript instead of Java.  Additionally, the {{ and {{{
+expressed in Javascript instead of Java.  Additionally, the `{{` and `{{{`
 syntax from the Mustache template system is also supported.
 
- <% code %>: code inserted into template, but nothing implicitly output
- <%= comma-separated-values %>: all values are appended to template output
- <%# dynamic value %>: the value is output and then dynamically updated if it changes
-   Ex. item<%# this.value.value.activeCount == 1 ? '' : 's' %>, will add or remove the 's' when activeCount changes
- %%<value> short for for <%= this<value> %>, where <value> can be either a property or a method call
- $$<propertyName> short for <%= this.createView(this.model_.getProperty('propertyName')).toHTML() %>, used to embed sub-views
- $$<actionName> embeds an ActionButton for the named action
- {{comma-separated-values}}: same as <%= but one character shorter, uses handlebars syntax, output is escaped
- {{{comma-separated-values}}}: same as <%= but one character shorter, uses handlebars syntax, output is not escaped
- \<new-line>: ignored
+* `<% code %>`: code inserted into template, but nothing implicitly output.
+* `<%= comma-separated-values %>`: all values are appended to template output.
+* `<%# dynamic value %>`: the value is output and then dynamically updated if it changes:
 
-The standard JSP syntax of <%! %> for declarations is not used because
+        item<%# this.value.value.activeCount == 1 ? '' : 's' %>
+
+    will add or remove the `'s'` when `activeCount` changes.
+
+* `%%<value>`: short for `<%= this<value> %>`, where `<value>` can be either a property or a method call
+* `$$<propertyName>`: short for `<%= this.createView(this.model_.getProperty('propertyName')).toHTML() %>`, used to embed sub-views
+* `$$<actionName>` embeds an `ActionButton` for the named action
+* `{{comma-separated-values}}`: same as `<%=` but one character shorter, uses handlebars syntax, output is escaped
+* `{{{comma-separated-values}}}`: same as `<%=` but one character shorter, uses handlebars syntax, output is not escaped
+* `<new-line>`: ignored
+
+The standard JSP syntax of `<%! %>` for declarations is not used because
 Javascript does not have different modes for declaring variables and
-code.  Just us the <% %> tag for declaring local variables.  (Declare
+code.  Just use the `<% %>` tag for declaring local variables.  (Declare
 class variables and methods in your model, just as you normally
 would.)
 
-<%= value1, value2, ... valueN %> is the same as: <% out(value1, value2, ..., valueN); %>
+`<%= value1, value2, ... valueN %>` is the same as: `<% out(value1, value2, ..., valueN); %>`
 
-Configuring $$ Views and Actions
+### Configuring `$$` Views and Actions
 
-Sub-Views or Actions defined with the $$ syntax can be configured by providing an optional parameter map.
+Sub-views or Actions defined with the `$$` syntax can be configured by providing an optional parameter map.
 
 Ex.
 ```javascript
 $$filteredDAO{tagName: 'ul', elementId: 'todo-list'}
 ```
 
-Defined in Models
+## Defined in Models
 
- Templates can be defined in-line in Models.  Example:
+ Templates can be defined in-line in `Model`s.  Example:
 
 ```javascript
    templates:[
@@ -74,8 +78,8 @@ Defined in Models
 ```
 
 The best way to edit templates is to use the FOAM Modeller
-(modeller.html) as it allows you to edit templates across
-multiple-lines without having to escape newline characters or
+(`modeller.html`) as it allows you to edit templates across
+multiple lines without having to escape newline characters or
 concatenate strings.
 
 
@@ -85,13 +89,13 @@ If you prefer to edit templates using your favourite editor, rather
 than the FOAM modeller, then storing the templates external to the
 model file may be preferred.  To do this, just leave out the
 'template:' portion of the template JSON and instead put the template
-in an external file named: <Model Name>_<Template Name>.ft.  For
-example, the above template, taken from the CIssueTileView model,
-would appear in a file named 'CIssueTileView_toHTML.ft'.
+in an external file named: `<Model Name>_<Template Name>.ft`.  For
+example, the above template, taken from the `CIssueTileView` model,
+would appear in a file named `CIssueTileView_toHTML.ft`.
 
-Ex. The following template adds the 'toHTML' method to the
-CIssueTileView model, so appears in a file called
-'CIssueTileView_toHTML.ft'.
+Ex. The following template adds the `toHTML` method to the
+`CIssueTileView` model, so appears in a file called
+`CIssueTileView_toHTML.ft`
 
 from: https://code.google.com/p/foam-framework/source/browse/apps/crbug/CIssueTileView_toHTML.ft
 ```html
@@ -121,15 +125,15 @@ from: https://code.google.com/p/foam-framework/source/browse/apps/crbug/CIssueTi
 ## Limitations of External Templates
 
 Attempting to use external templates when loading files using the
-file: protocol, will not work.  To work around this problem, either
-serve your files from a local HTTP server (Ex. python -m
-SimpleHTTPServer), or else run chrome with the
---allow-file-access-from-files option.
+`file:` protocol, will not work.  To work around this problem, either
+serve your files from a local HTTP server (Ex. `python -m SimpleHTTPServer`),
+or else run Chrome with the
+`--allow-file-access-from-files` option.
 
 
 ## Control Structures
 
-JSP's do not try to invent their own limited and proprietary control
+JSPs do not try to invent their own limited and proprietary control
 structures, but instead reuse the more powerful built-in controls
 structures of the host language (in our case: Javascript).  This saves
 the developer from having to learn and remember new incompatible and
@@ -194,14 +198,16 @@ from the first, it's just a simple method call.
 
 Ex.
 
+```
 template1
 blah blah blah
 <% this.template2(out) %>
 blah blah blah
+```
 
 Note that the following would also work:
 
-<%= this.template2() %>
+    <%= this.template2() %>
 
 But this has the disadvantage, common to many templating systems, that
 it would result in re-copying generated output once for each level of
@@ -211,14 +217,15 @@ passing the output stream down instead, means that it is only O(size).
 
 A short form for for the above would be just:
 
+```
 %%template2()
-
+```
 
 ## Sub-Views
 
-When calling a sub-view, if 'this' extends AbstractView, then the
-sub-view will automatically be added as a child so that its initHTML()
-method will be called when this.initHTML() is called.
+When calling a sub-view, if `this` extends `View`, then the
+sub-view will automatically be added as a child so that its `initHTML()`
+method will be called when `this.initHTML()` is called.
 
 Ex.
 ```html
@@ -229,24 +236,24 @@ Ex.
 
 ## Escaping HTML
 
-The simplest way to escape your output as HTML is the use the {{ }} tag.
+The simplest way to escape your output as HTML is the use the `{{ }}` tag.
 
 Ex.
 
-{{"&lt;b&gt;bold&lt;b&gt;"}}
+    {{"<b>bold</b>"}}
 
 Will generate:
 
-&lt;b&gt;bold&lt;b&gt;
+    &lt;b&gt;bold&lt;/b&gt;
 
 Another method is to do:
 
-<%= this.strToHTML("&lt;b&gt;bold&lt;b&gt;") %>
+    <%= this.strToHTML("<b>bold</b>") %>
 
 
 ## Debugging
 
-To set a breakpoint in a template, add the following: <% debugger; %>
+To set a breakpoint in a template, add the following: `<% debugger; %>`
 
 
 ## Editor Support
@@ -254,8 +261,7 @@ To set a breakpoint in a template, add the following: <% debugger; %>
 FOAM templates use the standard JSP syntax, so syntax highlighting is
 available for many common editors.
 
-For Emacs, see:
-   http://www.emacswiki.org/emacs/JspMode
+For Emacs, see [http://www.emacswiki.org/emacs/JspMode]().
 
 Also, you should generally have very little code in your templates, so
 HTML highlighting should normally be sufficient.
@@ -280,17 +286,17 @@ means that the grammar is open to extension without requiring
 modification to the default grammar.  This allows the templating
 system to be extended at the library level.  New tags can be easily
 added as needed by libraries or applications.  As an example, it only
-required three extra lines of code to add the Handlebars-like {{ }}
-and {{{ }}} tags.
+required three extra lines of code to add the Handlebars-like `{{ }}`
+and `{{{ }}}` tags.
 
 ### Object-Oriented
 Most templating systems are not object-oriented, and
 as a result, are not as easy to use as they could be, and incur an
-impedence-mismatch when working with objects.  It is common for
+impedance mismatch when working with objects.  It is common for
 templating systems to be passed in a map/hash/scope/context of data to
 be used to populate the data.  FOAM Templates on the other hand, just
-use 'this'.  This avoids extra work on the part of both the
-develelopers writing the code, and the computers executing it.
+use `this`.  This avoids extra work on the part of both the
+developers writing the code, and the computers executing it.
 Furthermore, it allows easy access to other methods of the object,
 without the need for the methods to be bound and copied one-by-one
 into a map.
@@ -317,6 +323,7 @@ the bottleneck.
 
 FOAM Templates achieve their high-level of performance from a number
 of design decisions:
+
 1. FOAM Templates are compiled, not interpreted.
 2. FOAM's O(size) template nesting.
 3. Minimizing garbage-generation.
@@ -339,10 +346,10 @@ to that other object's class.  Just like with "inheritance", this
 approach contributes to template reuse and maintainability.
 
 ### Lazy Compilation
-For hosted-apps, FOAM can defer template compilation until they are
+For hosted apps, FOAM can defer template compilation until they are
 first used, which saves memory.
 
-### Packaged-Application Compatible
+### Packaged Application Compatible
 FOAM Templates are the only dynamic templating system to work with
 Chrome packaged-apps.  Given that Chrome apps are an important
 use-case for FOAM, this is of critical importance.
@@ -353,7 +360,7 @@ required, which shortens the development cycle and increases developer
 productivity.
 
 ### Simple
-FOAM Templates are much simpler to use that other templating systems.
+FOAM Templates are much simpler to use than other templating systems.
 The control-structures are the standard Javascript structures that
 developers already know, and templates are called as just regular
 methods.  No knowledge of compiling or binding to templates is needed.
@@ -362,14 +369,12 @@ methods.  No knowledge of compiling or binding to templates is needed.
 FOAM Templates are based on the extremely popular JSP standard, which
 means that the syntax is already familiar to many developers, and most
 programming editors will have a mode for editing and providing
-syntax-colouring.  There are litterally dozens of books available on
-JSP's.
-
+syntax-colouring.  There are literally dozens of books available on
+JSPs.
 
 
 ## References:
-[JSP's](http://www.oracle.com/technetwork/java/javaee/jsp/index.html)
 
-[Books on JSP's](http://www.amazon.com/s/ref=nb_sb_noss_2?url=search-alias%3Dstripbooks&field-keywords=java%20server%20pages)
-
-[Mustache](http://mustache.github.io/)
+* [JSPs](http://www.oracle.com/technetwork/java/javaee/jsp/index.html)
+* [Books on JSPs](http://www.amazon.com/s/ref=nb_sb_noss_2?url=search-alias%3Dstripbooks&field-keywords=java%20server%20pages)
+* [Mustache](http://mustache.github.io/)
