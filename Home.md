@@ -1,5 +1,7 @@
 [Key Concepts](KeyConcepts)
 
+[RISC-y APIs](RISCAPIS)
+
 [Coding Style](CodingStyle)
 
 [Link Log](LinkLog)
