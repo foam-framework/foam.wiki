@@ -1,6 +1,6 @@
 [Key Concepts](KeyConcepts)
 
-[RISC-y APIs](RISCAPIS)
+[RISC-y APIs](RISC-y APIs)
 
 [Coding Style](CodingStyle)
 
