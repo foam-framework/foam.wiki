@@ -30,18 +30,18 @@ expressed in Javascript instead of Java.  Additionally, the `{{` and `{{{`
 syntax from the Mustache template system is also supported.
 
 * `<% code %>`: code inserted into template, but nothing implicitly output.
-* `<%= comma-separated-values %>`: all values are appended to template output.
+* `<%= comma-separated-values %>`: all values are appended to template output, without HTML escaping.
 * `<%# dynamic value %>`: the value is output and then dynamically updated if it changes:
 
         item<%# this.value.value.activeCount == 1 ? '' : 's' %>
 
     will add or remove the `'s'` when `activeCount` changes.
 
-* `%%<value>`: short for `<%= this<value> %>`, where `<value>` can be either a property or a method call
-* `$$<propertyName>`: short for `<%= this.createView(this.model_.getProperty('propertyName')).toHTML() %>`, used to embed sub-views
-* `$$<actionName>` embeds an `ActionButton` for the named action
-* `{{comma-separated-values}}`: same as `<%=` but one character shorter, uses handlebars syntax, output is escaped
-* `{{{comma-separated-values}}}`: same as `<%=` but one character shorter, uses handlebars syntax, output is not escaped
+* `%%<value>`: short for `<%= this.<value> %>`, where `<value>` can be either a property or a method call
+* `$$<propertyName>`: short for `<%= this.createTemplateView('propertyName').toHTML() %>`, used to embed sub-views.  For DetailViews, it will look for a property in the view's data object, and if it doesn't exist, then it will look for the property in the DetailView itself.
+* `$$<actionName>` embeds an `ActionButton` for the named action. For DetailViews, it will look for an action in the view's data object, and if it doesn't exist, then it will look for the action in the DetailView itself.
+* `{{comma-separated-values}}`: same as `<%=` but one character shorter, uses handlebars syntax, output is escaped (unlike `<%`)
+* `{{{comma-separated-values}}}`: same as `<%=` but one character shorter, uses handlebars syntax, output is not escaped (like `<%`)
 * `<new-line>`: ignored
 
 The standard JSP syntax of `<%! %>` for declarations is not used because
@@ -63,7 +63,7 @@ $$filteredDAO{tagName: 'ul', elementId: 'todo-list'}
 
 ## Defined in Models
 
- Templates can be defined in-line in `Model`s.  Example:
+ Templates can be defined in-line in `Model`s.  Three separate forms are allowed:
 
 ```javascript
    templates:[
@@ -73,21 +73,50 @@ $$filteredDAO{tagName: 'ul', elementId: 'todo-list'}
         name: 'toHTML',
         description: 'TileView',
         template: '<div class="gridtile"><table cellspacing="0" cellpadding="0"><tbody><tr><td class="id"><img src="https://ssl.gstatic.com/codesite/ph/images/star_off.gif"><a href="https://code.google.com/p/chromium/issues/detail?id=<%= this.issue.id %>"><%= this.issue.id %></a></td><td class="status"><%= this.issue.status %></td></tr><tr><td colspan="2"><div><a href="https://code.google.com/p/chromium/issues/detail?id=<%= this.issue.id %>"><%= this.issue.summary %></a></div></td></tr></tbody></table></div>'
-     }
+     },
    ]
+
+   templates:[
+     {
+        model_: 'Template',
+
+        name: 'toHTML',
+        description: 'TileView',
+        template: function() {/*
+           <div class="gridtile">
+             <table cellspacing="0" cellpadding="0">
+             ...
+             </table>
+           </div>
+        */}
+     },
+   ]
+
+   templates:[
+     function toHTML() {/*
+       <div class="gridtile">
+         <table cellspacing="0" cellpadding="0">
+           ...
+         </table>
+      </div>
+     */}
+   ]
+
 ```
 
+The second two formats allow you to more easily embed multi-line templates.
+
+<!--
 The best way to edit templates is to use the FOAM Modeller
 (`modeller.html`) as it allows you to edit templates across
 multiple lines without having to escape newline characters or
 concatenate strings.
-
+-->
 
 ## External Templates
 
-If you prefer to edit templates using your favourite editor, rather
-than the FOAM modeller, then storing the templates external to the
-model file may be preferred.  To do this, just leave out the
+You may prefer to store larger templates in an external file.
+To do this, just leave out the
 'template:' portion of the template JSON and instead put the template
 in an external file named: `<Model Name>_<Template Name>.ft`.  For
 example, the above template, taken from the `CIssueTileView` model,
