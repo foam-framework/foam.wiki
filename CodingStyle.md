@@ -65,6 +65,8 @@ If a model has more properties than can be effectively displayed in a `TableView
 Line lengths should be 80 characters or less, except for embedded data, like templates or sprites, or when modifying the code to make it fit in less than 80 characters would actually makes it less readable.
 
 ## Other
+Do not quote map keys unless necessary.
+Do not leave trailing unnecessary comma.
 Except where noted below, FOAM conforms to the Google Javascript Styleguide available at:
 
 http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml
