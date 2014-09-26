@@ -20,3 +20,8 @@
 
 [FOAM Compared To Enterprise Java Beans](ComparedToEJB)
 
+## FOAM Applications & Demos
+* [[QuickBug]]
+* [[MBug]]
+* [Catalog of Demos](http://foam-framework.github.io/foam/foam/demos/DemoCat.html)
+
