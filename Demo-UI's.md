@@ -1,3 +1,5 @@
+A catalog of FOAM demos can be found [here](http://foam-framework.github.io/foam/demos/DemoCat.html).
+
 We've created several small FOAM apps which both help to demonstrate how to use FOAM, and to contrast the FOAM method of application development with that of other JS libraries.
 
 1. TodoMVC.com is a project which offers the same simple Todo application implemented using most of the popular JavaScript frameworks used today.  Google technologies such as: Closure, Angular, Polymer, GWT, and Dart, are all represented.
