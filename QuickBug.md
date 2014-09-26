@@ -72,3 +72,8 @@ Shift-Ctrl-+/- allow you to change the magnification level of the QuickBug scree
 
 ## Bookmarks
 Click on the star icon to create a new bookmark and browse or recall existing bookmarks from the bookmarks menu.  A bookmark named 'Default' will automatically be loaded on startup. 
+
+# Screenshot
+
+![QuickBug Screenshot](http://foam-framework.github.io/foam/foam/demos/democat/QuickBug.png)
+
