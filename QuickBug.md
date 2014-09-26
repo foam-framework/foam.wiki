@@ -25,8 +25,9 @@ QuickBug has an accompanying Chrome Extension which detects Crbug URL's and redi
 * [Browse Issues & Feature Requests](https://code.google.com/p/foam-framework/issues/list?can=2&q=App%3DCrbug+&colspec=ID+Type+Status+Priority+Milestone+App+Owner+Summary&cells=tiles)
 * [Report an Issue](https://code.google.com/p/foam-framework/issues/entry?template=Report%20QuickBug%20Issue)
 
-# Other
+# Links
 * [Slides](https://docs.google.com/a/google.com/presentation/d/139TUw8tLtqRzFSHGoLTQ7fjl1pndGIwgDLu9IVOuKQw/pub?start=false&loop=false&delayms=3000)
+* [Source Code](https://github.com/foam-framework/foam/tree/master/apps/quickbug)
 
 # Crbug Differences
 
