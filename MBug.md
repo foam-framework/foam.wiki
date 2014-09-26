@@ -1,20 +1,20 @@
 Mobile QuickBug is a simplified version of [[QuickBug]] designed for mobile devices.  It lets you browse and update Issues for [code.google.com](https://code.google.com/) projects, including [chromium](https://code.google.com/p/chromium/).
 
-# Run MBug:
+## Run MBug:
 * [Web Version](http://foam-framework.github.io/foam/apps/mbug/main.html) (make sure you're not blocking pop-ups)
 * [Android Google Play Store Version](https://play.google.com/store/apps/details?id=com.foamdev.apps.MBug)
 
-# Issues
+## Issues
 * [Browse Issues & Feature Requests](https://code.google.com/p/foam-framework/issues/list?can=2&q=App%3DMBug&colspec=ID+Type+Status+Priority+Milestone+App+Owner+Summary&cells=tiles)
 * [Open New Issue](https://code.google.com/p/foam-framework/issues/entry?template=Report%20MBug%20Issue)
 
-# Mailing List
+## Mailing List
 
 * [foam-framework-discuss@googlegroups.com](https://groups.google.com/forum/#!forum/foam-framework-discuss)
 
-# Links:
+## Links:
 * [Slides](https://docs.google.com/a/google.com/presentation/d/139TUw8tLtqRzFSHGoLTQ7fjl1pndGIwgDLu9IVOuKQw/pub?start=false&loop=false&delayms=3000)
 * [Source Code](https://github.com/foam-framework/foam/tree/master/apps/mbug)
 
-# Screenshot
+## Screenshot
 ![MBug Screenshot](http://foam-framework.github.io/foam/foam/demos/democat/MBug.png)
