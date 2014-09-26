@@ -40,7 +40,7 @@ QuickBug does not use paging when viewing the issue list, but instead uses conti
 When viewing an issue's popup Preview view, by hovering over its ID in the table view, the blocking and blocked-on lists show the complete tree of blocking/blocked-on issues, not just those immediately associated with the current list.
  
 ## Search
-QuickBug's query language is a more powerful super-set of the Mustang-based query language used on the website.  Query sub-expressions can be arbitrarily nested with parenthesis and field 'short-names' can be used (like 's' instead of 'status') to allow for faster entry.  However, keep in mind that advanced queries may not be able to be handled when exported to crbug.com.
+QuickBug's query language is a super-set of the query language used on the website.  Query sub-expressions can be arbitrarily nested with parenthesis and field 'short-names' can be used (like 's' instead of 'status') to allow for faster entry.  However, keep in mind that advanced queries may not be able to be handled when exported to crbug.com.
 
 ## Drag & Drop
 In the Grid-View, you can drag-and-drop tiles between cells.  This provides a fast method for triaging issues.
