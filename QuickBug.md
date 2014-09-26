@@ -12,10 +12,9 @@ Quick Bug mostly mimics the appearance and behaviour of crbug.com.  However, it 
 # Extension
 QuickBug has an accompanying Chrome Extension which detects Crbug URL's and redirects them to be opened by QuickBug instead.
 
-# Mailing Lists
+# Mailing List
 
-* quickbug-announce@google.com
-* quickbug-discuss@google.com
+* [foam-framework-discuss@googlegroups.com](https://groups.google.com/forum/#!forum/foam-framework-discuss)
 
 # Chrome Web Store:
   
