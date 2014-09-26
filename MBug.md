@@ -8,6 +8,10 @@ Mobile QuickBug is a simplified version of [[QuickBug]] designed for mobile devi
 * [Browse Issues & Feature Requests](https://code.google.com/p/foam-framework/issues/list?can=2&q=App%3DMBug&colspec=ID+Type+Status+Priority+Milestone+App+Owner+Summary&cells=tiles)
 * [Open New Issue](https://code.google.com/p/foam-framework/issues/entry?template=Report%20MBug%20Issue)
 
+# Mailing List
+
+* [foam-framework-discuss@googlegroups.com](https://groups.google.com/forum/#!forum/foam-framework-discuss)
+
 # Links:
 * [Slides](https://docs.google.com/a/google.com/presentation/d/139TUw8tLtqRzFSHGoLTQ7fjl1pndGIwgDLu9IVOuKQw/pub?start=false&loop=false&delayms=3000)
 * [Source Code]()
