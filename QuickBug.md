@@ -18,15 +18,15 @@ QuickBug has an accompanying Chrome Extension which detects Crbug URL's and redi
 * quickbug-discuss@google.com
 
 # Chrome Web Store:
-
   
-* QuickBug
-* QuickBug Extension
+* [QuickBug](https://chrome.google.com/webstore/detail/quickbug/hmdcjljmcglpjnmmbjhpialomleabcmg)
+* [QuickBug Extension](https://chrome.google.com/webstore/a/google.com/detail/quickbug-url-capture-exte/ihmkaobpneigmkihiippbllikkkoklal)
 
 # Other
 
-* Slides
-* Known Issues & Feature Requests
+* [Slides](https://docs.google.com/a/google.com/presentation/d/139TUw8tLtqRzFSHGoLTQ7fjl1pndGIwgDLu9IVOuKQw/pub?start=false&loop=false&delayms=3000)
+* [Known Issues & Feature Requests](https://code.google.com/p/foam-framework/issues/list?can=2&q=App%3DCrbug+&colspec=ID+Type+Status+Priority+Milestone+App+Owner+Summary&cells=tiles)
+* [Report an Issue](https://code.google.com/p/foam-framework/issues/entry?template=Report%20QuickBug%20Issue)
 
 # Crbug Differences
 
