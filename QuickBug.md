@@ -1,4 +1,4 @@
-Quick Bug is an alternative UI to crbug.com and all issue trackers on code.google.com.  It offers performance and offline capabilities.
+Quick Bug is an alternative UI to crbug.com and all issue trackers on code.google.com.  It offers improved performance and extra capabilities. [[MBug]] is a simplified version of QuickBug designed for Mobile use.
 
 # Features
 Quick Bug mostly mimics the appearance and behaviour of crbug.com.  However, it does provide some additional functionality:
