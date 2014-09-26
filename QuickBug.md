@@ -1,7 +1,7 @@
-Quick Bug is an alternative UI to the standard crbug.com/code.google.com issue tracker.  It can be used to track issues for any code.google.com project, including Chromium.  QuickBug offers improved performance and some extra capabilities. [[MBug]] is a simplified version of QuickBug designed for Mobile use.
+QuickBug is an alternative UI to the standard crbug.com/code.google.com issue tracker.  It can be used to track issues for any code.google.com project, including Chromium.  QuickBug offers improved performance and some extra capabilities. [[MBug]] is a simplified version of QuickBug designed for Mobile use.
 
 # Features
-Quick Bug mostly mimics the appearance and behaviour of crbug.com.  However, it does provide some additional functionality:
+QuickBug mostly mimics the appearance and behaviour of crbug.com.  However, it does provide some additional functionality:
 * Offline Search
 * More Powerful Query Language
 * Drag & Drop
@@ -65,7 +65,7 @@ The small link icon to the right of the search field can be clicked to provide a
 If you paste a codesite issue link into your searchbox, QuickBug will parse the link and configure your current search and view to match that query.  This works for any codesite project, not just chromium.
 
 ## History
-Browser history is not a feature of packaged apps, but FOAM provides similar functionality.  You'll notice left and right arrow icons in the top-left corner of QuickBug.  These behave in a similar fashion to regular browser history actions.  The refresh icon forces an immediate data sync.
+Browser history is not a feature of packaged apps, but QuickBug provides similar functionality.  You'll notice left and right arrow icons in the top-left corner of QuickBug.  These behave in a similar fashion to regular browser history actions.  The refresh icon forces an immediate data sync.
 
 ## Zoom 
 Shift-Ctrl-+/- allow you to change the magnification level of the QuickBug screen, just as they would if it were a hosted webpage.
