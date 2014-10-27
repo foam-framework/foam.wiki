@@ -1,4 +1,4 @@
-FOAM is an open-source full-stack, reactive-MVC, metaprogramming Javascript framework.
+FOAM is an open-source, full-stack, reactive-MVC, metaprogramming Javascript framework.
 
 A more complete description can be found on the [About page](http://foam-framework.github.io/foam/about/).
 
