@@ -4,21 +4,15 @@ A more complete description can be found on the [About page](http://foam-framewo
 
 The best place to start is the [Tutorial](http://foam-framework.github.io/foam/tutorial/0-intro/).
 
-[Key Concepts](KeyConcepts)
-
-[RISC-y APIs](RISC-y APIs)
-
-[Coding Style](CodingStyle)
-
-[Link Log](LinkLog)
-
-[Templates](Templates)
-
-[Design Patterns](DesignPatterns)
-
-[UI Tests](UI Tests)
-
-[API Docs](http://foam-framework.github.io/foam/foam/apps/docs/docbrowser.html)
+## FOAM Topics
+* [Key Concepts](KeyConcepts)
+* [RISC-y APIs](RISC-y APIs)
+* [Coding Style](CodingStyle)
+* [Link Log](LinkLog)
+* [Templates](Templates)
+* [Design Patterns](DesignPatterns)
+* [UI Tests](UI Tests)
+* [API Docs](http://foam-framework.github.io/foam/foam/apps/docs/docbrowser.html)
 
 ## FOAM Applications & Demos
 * [[QuickBug]]
