@@ -1,3 +1,9 @@
+FOAM is an open-source full-stack, reactive-MVC, metaprogramming Javascript framework.
+
+A more complete description can be found on the [About page](http://foam-framework.github.io/foam/about/).
+
+The best place to start is the [Tutorial](http://foam-framework.github.io/foam/tutorial/0-intro/).
+
 [Key Concepts](KeyConcepts)
 
 [RISC-y APIs](RISC-y APIs)
