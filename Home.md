@@ -12,6 +12,8 @@
 
 [UI Tests](UI Tests)
 
+[API Docs](http://foam-framework.github.io/foam/foam/apps/docs/docbrowser.html)
+
 ## FOAM Applications & Demos
 * [[QuickBug]]
 * [[MBug]]
