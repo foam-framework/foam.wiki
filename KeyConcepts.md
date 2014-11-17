@@ -19,7 +19,7 @@ beyond the run-time creation of simple classes.
 
 ## Model-Oriented
 
-FOAM is model-oriented, it that it "models" programming entities (classes, prototypes, objects, etc.).  Models are higher-level abstract definitions which can be converted to lower level languages like Javascript or Java.  FOAM is a textbook Model Driven Development (MDD) system.
+FOAM is model-oriented, in that it "models" programming entities (classes, prototypes, objects, etc.).  Models are higher-level abstract definitions which can be converted to lower level languages like Javascript or Java.  FOAM is a textbook Model Driven Development (MDD) system.
 
 ## Feature-Oriented
 
