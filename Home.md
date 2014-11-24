@@ -5,6 +5,7 @@ A more complete description can be found on the [About page](http://foam-framewo
 The best place to start is the [Tutorial](http://foam-framework.github.io/foam/tutorial/0-intro/).
 
 ## FOAM Topics
+* [Introduction to FOAM Programming](https://docs.google.com/presentation/d/1KQkRJOiEBDktgFSa3qlehLFwtogssKbnaHBrZ26mWtk/pub?start=false&loop=false&delayms=3000)
 * [Key Concepts](KeyConcepts)
 * [RISC-y APIs](RISC-y APIs)
 * [Coding Style](CodingStyle)
