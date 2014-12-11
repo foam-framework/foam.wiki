@@ -26,6 +26,12 @@ if ( condition ) {
 
 }
 
+if ( ! condition ) {
+
+}
+
+var x = condition ? value1 : value2;
+
 function f(a, b, c) {
   ...
 }
