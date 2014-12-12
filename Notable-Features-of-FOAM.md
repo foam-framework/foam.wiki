@@ -1,7 +1,5 @@
 FOAM possesses several features which are uncommon amongst Javascript MVC frameworks.  These include:
-**FOAM would be a powerful addition to the TodoMVC because of the many rare features that distinguish it from other JS MVC frameworks, including some that are unique to our framework:
 
-  
 1. Reactive MVC: FOAM introduces a new variation of MVC, that we call Reactive-MVC, which is, as the name suggests, a hybrid of reactive-programming and traditional MVC.  Every property of every modelled object in FOAM is a potential model.  If you access '`obj.field1`' then you get the regular value of obj's field1 property.  But if you access obj.$ you get a '`Value`', which is essentially an MVC-Model with the following interface:
 
   
