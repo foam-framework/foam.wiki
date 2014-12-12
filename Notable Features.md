@@ -2,7 +2,7 @@ FOAM possesses several features which are uncommon amongst Javascript MVC framew
 
 1. Reactive MVC: FOAM introduces a new variation of MVC, that we call Reactive-MVC, which is, as the name suggests, a hybrid of reactive-programming and traditional MVC.  Every property of every modelled object in FOAM is a potential model.  If you access '`obj.field1`' then you get the regular value of obj's field1 property.  But if you access obj.$ you get a '`Value`', which is essentially an MVC-Model with the following interface:
 
-  
+>
     interface Value {
      Object get();
      void set(Object o);
@@ -14,7 +14,7 @@ FOAM possesses several features which are uncommon amongst Javascript MVC framew
 
     Users can also do [spreadsheet-like reactive programming](http://foam-framework.github.io/foam/foam/demos/DemoCat.html?q=reacting).  The code from that example demonstrates this by having a set of objects react to movement of the mouse cursor:
   
-  
+ 
     // Make clock1 follow the mouse
     Events.dynamic(function () { clock1.x = mouse.x; clock1.y = mouse.y; });
   
@@ -23,7 +23,8 @@ FOAM possesses several features which are uncommon amongst Javascript MVC framew
        clock2.x = clock1.x + 200*Math.cos(timer.time*Math.PI/1000);
        clock2.y = clock1.y + 200*Math.sin(timer.time*Math.PI/1000);
     });
-  
+
+
     Any function that is supplied to `Events.dynamic()` is automatically updated whenever any of the dependent values in the function update.  No need for listeners, events or batching logic.  Also note that in the second function above, we use '`timer.time`'.  Dynamic functions which react to time are essentially animations. This gives FOAM animation support as a natural consequence of its reactive programming support. See our [animation demo](http://foam-framework.github.io/foam/foam/demos/demoBlockDiagram.html) for an example.
 
   
