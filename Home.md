@@ -4,7 +4,7 @@ A more complete description can be found on the [About page](http://foam-framewo
 
 The best place to start is the [Tutorial](http://foam-framework.github.io/foam/tutorial/0-intro/).
 
-Ask questions on the [foam-framework-discuss@googlegroups.com](https://groups.google.com/forum/#!forum/foam-framework-discuss) mailing list.
+Ask questions on the [foam-framework-discuss@googlegroups.com](https://groups.google.com/forum/#!forum/foam-framework-discuss) mailing list and search previous Q&A's on [FOAM-Overflow](http://foam-framework.github.io/foam/foam/apps/overflow/Overflow.html).
 
 ## FOAM Topics
 * [Introduction to FOAM Programming](https://docs.google.com/presentation/d/1KQkRJOiEBDktgFSa3qlehLFwtogssKbnaHBrZ26mWtk/pub?start=false&loop=false&delayms=3000)
