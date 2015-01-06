@@ -16,6 +16,7 @@ Ask questions on the [foam-framework-discuss@googlegroups.com](https://groups.go
 * [Design Patterns](DesignPatterns)
 * [UI Tests](UI Tests)
 * [API Docs](http://foam-framework.github.io/foam/foam/apps/docs/docbrowser.html)
+* [[Deployment]]
 
 ## FOAM Applications & Demos
 * [[QuickBug]]
