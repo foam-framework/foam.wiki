@@ -277,7 +277,7 @@ Will generate:
 
 Another method is to do:
 
-    <%= this.strToHTML("<b>bold</b>") %>
+    <%= escapeHTML("<b>bold</b>") %>
 
 
 ## Debugging
