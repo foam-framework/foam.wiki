@@ -17,4 +17,4 @@ Mobile QuickBug is a simplified version of [[QuickBug]] designed for mobile devi
 * [Source Code](https://github.com/foam-framework/foam/tree/master/js/foam/apps/mbug)
 
 ## Screenshot
-![MBug Screenshot](http://foam-framework.github.io/foam/foam/demos/democat/GMail.png)
+![MBug Screenshot](http://foam-framework.github.io/foam/foam/demos/democat/MBug.png)
