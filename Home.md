@@ -2,7 +2,7 @@ FOAM is an open-source modelling framework, written in Javascript.  It lets you 
 
 FOAM supports building text, HTML, and graphical views of DSL's by using a small Model View Controller (MVC) library, which is itself modelled with FOAM.  FOAM's MVC library can be reused by modelled applications.
 
-Notable features of FOAM's MVC library include its support for Functional Reactive Programming (FRP), which simplifies dynamic value binding, strong support for animations, and unified canvas/DOM support.
+Notable features of FOAM's MVC library include support for Functional Reactive Programming (FRP), which simplifies dynamic value binding, strong support for animations, a unified canvas/DOM component model, and composable Data Access Object (DAO's).
 
 A more complete description can be found on the [About page](http://foam-framework.github.io/foam/about/).
 
