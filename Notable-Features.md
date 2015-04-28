@@ -2,7 +2,7 @@ FOAM possesses several features which are uncommon amongst Javascript MVC framew
 
 1. Reactive MVC: FOAM introduces a new variation of MVC, that we call Reactive-MVC, which is a hybrid of Functional Reactive Programming (FRP) and traditional MVC.  Every property of every modelled object in FOAM is a potential model.  If you access '`obj.field1`' then you get the regular value of obj's field1 property.  But if you access obj$ you get a '`Value`', which is essentially an MVC-Model with the following interface:
 
->     interface Value {
+    >     interface Value {
 >         Object get();
 >         void set(Object o);
 >         addListener(Listener l);
@@ -27,7 +27,6 @@ FOAM possesses several features which are uncommon amongst Javascript MVC framew
 
     Any function that is supplied to `Events.dynamic()` is automatically updated whenever any of the dependent values in the function update.  No need for listeners, events or batching logic.  Also note that in the second function above, we use '`timer.time`'.  Dynamic functions which react to time are essentially animations. This gives FOAM animation support as a natural consequence of its reactive programming support. See our [animation demo](http://foam-framework.github.io/foam/foam/demos/demoBlockDiagram.html) for an example.
 
-  
   
 2. Standardized Data Access Objects (DAO's): FOAM uses a standard interface for accessing data, irregardless of the underlying storage mechanism.  With only a one-line change, the TodoMVC example can be switched from using local storage, to chrome storage, sync storage, IndexedDB, a REST server, or just simple arrays.  The DAO system also adds high-level features like: filtering, sorting, grouping, accumulators and joins.  Client-side caching, syncing, and offline support is also supported for network data sources.  A couple other features of note in this area include a superset of the query language seen in Google Search and GMail, and a client-side query-optimizer.  These two features ensure that you have rich performant search, even while offline. See our [DAO demo](http://foam-framework.github.io/foam/foam/demos/dao.html) for more details.
 
