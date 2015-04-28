@@ -1,8 +1,8 @@
 FOAM possesses several features which are uncommon amongst Javascript MVC frameworks.  These include:
 
-1. Reactive MVC: FOAM introduces a new variation of MVC, that we call Reactive-MVC, which is, as the name suggests, a hybrid of reactive-programming and traditional MVC.  Every property of every modelled object in FOAM is a potential model.  If you access '`obj.field1`' then you get the regular value of obj's field1 property.  But if you access obj.$ you get a '`Value`', which is essentially an MVC-Model with the following interface:
+1. Reactive MVC: FOAM introduces a new variation of MVC, that we call Reactive-MVC, which is a hybrid of Functional Reactive Programming (FRP) and traditional MVC.  Every property of every modelled object in FOAM is a potential model.  If you access '`obj.field1`' then you get the regular value of obj's field1 property.  But if you access obj$ you get a '`Value`', which is essentially an MVC-Model with the following interface:
 
-    >     interface Value {
+>     interface Value {
 >         Object get();
 >         void set(Object o);
 >         addListener(Listener l);
