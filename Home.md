@@ -1,4 +1,8 @@
-FOAM is an open-source, full-stack, reactive-MVC, metaprogramming Javascript framework.
+FOAM is an open-source modelling framework, written in Javascript.  It lets you create high-level models or Domain Specific Languages (DSL's), which can then either be interpreted or compiled to different target languages or environments.  Currently, it supports DSL's for entities/classes, parsers, animations, database queries, documents, and most importantly, for new DSL's.
+
+FOAM supports building text, HTML, and graphical views of DSL's by using a small Model View Controller (MVC) library, which is itself modelled with FOAM.  FOAM's MVC library can be reused by modelled applications.
+
+Notable features of FOAM's MVC library include its support for Functional Reactive Programming (FRP), which simplifies dynamic value binding, strong support for animations, and unified canvas/DOM support.
 
 A more complete description can be found on the [About page](http://foam-framework.github.io/foam/about/).
 
