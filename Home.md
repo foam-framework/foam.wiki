@@ -4,6 +4,8 @@ FOAM supports building text, HTML, and graphical views for DSLs using a small Mo
 
 The MVC library features support for simplified dynamic value binding with Functional Reactive Programming, strong support of animations, a unified canvas/DOM view model, and composable Data Access Objects.
 
+FOAM can greatly increase developer productivity by allow developers to express their solutions at a much higher and more succinct level.  When FOAM's MVC library is also used, application performance can also be increased by means of FOAM's efficient data-binding, caching, and query-optimizing mechanisms.
+ 
 A more complete description can be found on the [About page](http://foam-framework.github.io/foam/about/).
 
 The best place to start is the [Tutorial](http://foam-framework.github.io/foam/tutorial/0-intro/).
