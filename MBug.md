@@ -13,7 +13,7 @@ Mobile QuickBug is a simplified version of [[QuickBug]] designed for mobile devi
 * [foam-framework-discuss@googlegroups.com](https://groups.google.com/forum/#!forum/foam-framework-discuss)
 
 ## Links:
-* [Slides](https://docs.google.com/a/google.com/presentation/d/139TUw8tLtqRzFSHGoLTQ7fjl1pndGIwgDLu9IVOuKQw/pub?start=false&loop=false&delayms=3000)
+* [Slides](https://docs.google.com/presentation/d/1Ipt0hu2PHDgL8HCxkZN2unXURNt3s_D7u54C8EWkob0/pub?start=false&loop=false&delayms=3000)
 * [Source Code](https://github.com/foam-framework/foam/tree/master/js/foam/apps/mbug)
 
 ## Screenshot
