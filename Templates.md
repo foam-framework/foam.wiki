@@ -30,6 +30,7 @@ expressed in Javascript instead of Java.  Additionally, the `{{` and `{{{`
 syntax from the Mustache template system is also supported.
 
 * `<% code %>`: code inserted into template, but nothing implicitly output.
+* `<!-- comment -->`: XML-style comment, not included in output.
 * `<%= comma-separated-values %>`: all values are appended to template output, without HTML escaping.
 * `<%# dynamic value %>`: the value is output and then dynamically updated if it changes:
 
