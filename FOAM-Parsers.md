@@ -1,4 +1,12 @@
-## Parser Examples
+### Design
+
+FOAM parsers are base on "parse combinators".  They feature partial-eval on the next character to eliminate or reduce the number of options for the 'alternative' combinator.  The input data-structure, a PStream, is immutable, which simplifies the implementation because the stream doesn't need to have its state reset after backtracking. 
+
+### Source Code
+
+[Source](https://github.com/foam-framework/foam/blob/master/core/parse.js)
+
+### Parser Examples
 
 [Calculator parser](https://github.com/foam-framework/foam/blob/master/core/experimental/scaleParser.js)
 
