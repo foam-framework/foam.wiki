@@ -4,7 +4,7 @@ FOAM parsers are base on "parse combinators".  They feature partial-eval on the 
 
 ### Source Code
 
-[Source](https://github.com/foam-framework/foam/blob/master/core/parse.js)
+[Source](https://github.com/foam-framework/foam/blob/master/core/parse.js) (600 lines)
 
 ### Parser Examples
 
