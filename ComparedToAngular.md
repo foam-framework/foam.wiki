@@ -8,7 +8,7 @@ When used with Javascript, FOAM supports both DOM and Canvas with a unified prog
 Angular supports DOM.
 
 When used with Javascript, FOAM supports both client and server.
-Angular is a client only.
+Angular is client only.
 
 FOAM data-binding is O(# of changes).
 Angular (1.x) is O(# of bindings). 
