@@ -41,7 +41,7 @@ Strongly related to the previous point is the use of fine-grained components.  R
 
 We aren’t trying to model 100% of the solution.  We’re perfectly happy for a 90% solution (in practice, in Java where you can count the lines of code, we typically generate between 80-98% of the code), and then let you code the rest in your target language(s).  A lot of the custom code is only a few lines of code, or even only a single line.  This code is actually part of the model and includes things like pre and post property set functions, custom validation, method bodies, etc.  When our DSL and target language code work together, but the code is embedded in our DSL, rather than the other way around, we call this an “inverted internal DSL”.  Our mLang DSL for specifying database queries, on the other hand, is a regular internal DSL.
 
-However, for some specific problems, we actually do come up with 100% solutions.  The Chrome App Builder is written in FOAM and is used to Model and generate FOAM ChromeOS Kiosk and Digital Signage apps.  This is an entirely code-free modeller, but only for a limited domain.  (The app is very popular, with 17k users in the last week, and currently 20% of all new Chrome apps are built with it.)
+However, for some specific problems, we actually do come up with 100% solutions.  The Chrome App Builder is written in FOAM and is used to Model and generate FOAM ChromeOS Kiosk and Digital Signage apps.  This is an entirely code-free modeller, but only for a limited domain.  (The app is very popular, with >50k users and currently ~20% of all new Chrome apps are being built with it.)
 
 
 # Strong Canonical Interfaces
