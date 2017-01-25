@@ -8,17 +8,17 @@ We have a nice way of modeling the State Pattern so that certain methods of an o
 
 Properties can have code run pre/post the setter and also validation code called on the setter. We don't try to abstract away the underlying language(s) for this. Ex.:
 
-properties: [
-  {
-    class: 'Int',
-    name: 'age',
-    help: '...',
-    preSet: function(oldValue, newValue) {...},
-    postSet: function(oldValue, newValue) { ... },
-    validate: function(age) {
-      assert(age >= 0 && age < MAX_AGE, '...');      
-   }
-}
+    properties: [
+      {
+        class: 'Int',
+        name: 'age',
+        help: '...',
+        preSet: function(oldValue, newValue) {...},
+        postSet: function(oldValue, newValue) { ... },
+        validate: function(age) {
+          assert(age >= 0 && age < MAX_AGE, '...');      
+       }
+    }
 
 But if this app also needs to run in Java, then we add:
    javaValidate: `if ( age <0 || age > MAX_AGE ) throw(...);`
@@ -27,8 +27,8 @@ We could also have Java or Swift versions of preSet, postSet and other Property 
 
 When we see a particular pattern be used enough times, then we'll just introduce a new Property property for it, like for the above, we would just use:
 
-  minValue: 0,
-  maxValue: MAX_AGE
+      minValue: 0,
+      maxValue: MAX_AGE
 
 Similarly, we have properties for maxLength, pattern, etc.
 
