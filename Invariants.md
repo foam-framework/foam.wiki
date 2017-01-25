@@ -1,4 +1,4 @@
-Question: That’s one position, but then how do you specify and enforce invariants in your models?
+Question: How do you specify and enforce invariants in your models?
 
 Answer:
 
