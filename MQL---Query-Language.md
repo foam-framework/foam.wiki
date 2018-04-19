@@ -58,11 +58,14 @@
 The DigWebAgent (/service/dig) exposes MQL via the Query input field (mapped to form field 'q'). 
 
 Examples (using regionDAO):
-* name:Ontario
-* name=Ontario
-* name=Ontario OR name=Alberta (NOTE: normal space character, escaping is not necessary)
-* id=ON
-* id=ON AND name=Ontario
+
+| Query| Description |
+| --- | --- |
+| name:Ontario | The name contain the string "Ontario"|
+| name=Ontario | The name equal to the string "Ontario" |
+| name=Ontario OR name=Alberta | The name equal to the string "Ontario" or "Alberta" |
+| id=ON | The id equal to the string "ON" |
+| id=ON AND name=Ontario | The id equal to the string "ON" and the name equal to the string "Ontario" |
 
 ### Curl Examples
 * service/dig?dao=regionDAO&q=name:Ontario
