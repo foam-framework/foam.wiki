@@ -61,8 +61,12 @@ Examples (using regionDAO):
 * name:Ontario
 * name=Ontario
 * name=Ontario OR name=Alberta (NOTE: normal space character, escaping is not necessary)
+* id=ON
+* id=ON AND name=Ontario
 
 ### Curl Examples
 * service/dig?dao=regionDAO&q=name:Ontario
 * service/dig?dao=regionDAO&q=name=Ontario
 * service/dig?dao=regionDAO&q=name=Ontario%20OR%20name=Alberta
+* service/dig?dao=regionDAO&q=id=ON
+* service/dig?dao=regionDAO&q=id=ON%20OR%20name=Ontario
