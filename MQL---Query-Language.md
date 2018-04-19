@@ -33,7 +33,7 @@
     YYYY-MM-DDTHH:MM
 
 ## Usage
-### QueryParser 
+### QueryParser (direct)
 >       StringPStream sps = new StringPStream();
 >       sps.setString(q);
 >       PStream ps = sps;
@@ -47,7 +47,7 @@
 >         Predicate pred = (Predicate) ps.value();
 >       }
 
-### WebAgent
+### WebAgent (helper)
 >     try {
 >       dao = dao.where(new WebAgentQueryParser(dao.getOf()).parse(x, q));
 >     } catch ( IllegalArgumentException e ) {
