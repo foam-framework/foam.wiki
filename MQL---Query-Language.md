@@ -1,4 +1,4 @@
-MQL - Generic Google-like query-language.
+# MQL - Generic Google-like query-language.
 
     key:value                  key contains "value"
     key=value                  key exactly matches "value"
@@ -31,3 +31,23 @@ MQL - Generic Google-like query-language.
     YYYY-MM-DD
     YYYY-MM-DDTHH
     YYYY-MM-DDTHH:MM
+
+## Usage
+### WebAgentUsage
+>     try {
+>       dao = dao.where(new WebAgentQueryParser(dao.getOf()).parse(x, q));
+>     } catch ( IllegalArgumentException e ) {
+>       // thrown when a not null|empty 'q' fails to parse.
+>     }
+
+### DigWebAgent 
+The DigWebAgent (/service/dig) exposes MQL via the Query input field (mapped to form field 'q'). 
+Examples (using regionDAO):
+* name:Ontario
+* name=Ontario
+* name=Ontario OR name=Alberta (NOTE: normal space character, escaping is not necessary)
+
+### Curl Examples
+* q=name:Ontario
+* q=name=Ontario
+* q=name=Ontario%20OR%20name=Alberta
