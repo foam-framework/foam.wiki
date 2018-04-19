@@ -42,12 +42,13 @@
 
 ### DigWebAgent 
 The DigWebAgent (/service/dig) exposes MQL via the Query input field (mapped to form field 'q'). 
+
 Examples (using regionDAO):
 * name:Ontario
 * name=Ontario
 * name=Ontario OR name=Alberta (NOTE: normal space character, escaping is not necessary)
 
 ### Curl Examples
-* q=name:Ontario
-* q=name=Ontario
-* q=name=Ontario%20OR%20name=Alberta
+* &q=name:Ontario
+* &q=name=Ontario
+* &q=name=Ontario%20OR%20name=Alberta
