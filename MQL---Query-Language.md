@@ -33,6 +33,20 @@
     YYYY-MM-DDTHH:MM
 
 ## Usage
+### QueryParser 
+>       StringPStream sps = new StringPStream();
+>       sps.setString(q);
+>       PStream ps = sps;
+>       ParserContext px = new ParserContextImpl();
+>       ps = parser_.parse(ps, px);
+>       if ( ps == null ) {
+>         String message = getParsingError(x, q);
+>         logger.error(this.getClass().getSimpleName(), "failed to parse q", message);
+>       } else {
+>         parser_.setX(EmptyX.instance());
+>         Predicate pred = (Predicate) ps.value();
+>       }
+
 ### WebAgentUsage
 >     try {
 >       dao = dao.where(new WebAgentQueryParser(dao.getOf()).parse(x, q));
