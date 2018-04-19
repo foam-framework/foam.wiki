@@ -47,7 +47,7 @@
 >         Predicate pred = (Predicate) ps.value();
 >       }
 
-### WebAgentUsage
+### WebAgent
 >     try {
 >       dao = dao.where(new WebAgentQueryParser(dao.getOf()).parse(x, q));
 >     } catch ( IllegalArgumentException e ) {
