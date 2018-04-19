@@ -49,6 +49,6 @@ Examples (using regionDAO):
 * name=Ontario OR name=Alberta (NOTE: normal space character, escaping is not necessary)
 
 ### Curl Examples
-* &q=name:Ontario
-* &q=name=Ontario
-* &q=name=Ontario%20OR%20name=Alberta
+* service/dig?dao=regionDAO&q=name:Ontario
+* service/dig?dao=regionDAO&q=name=Ontario
+* service/dig?dao=regionDAO&q=name=Ontario%20OR%20name=Alberta
