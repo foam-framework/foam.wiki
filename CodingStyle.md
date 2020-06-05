@@ -30,6 +30,12 @@ if ( ! condition ) {
 
 }
 
+if ( condition ) {
+  // code here
+} else {
+  // code here
+}
+
 var x = condition ? value1 : value2;
 
 function f(a, b, c) {
