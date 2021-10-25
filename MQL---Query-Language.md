@@ -26,7 +26,6 @@
     key:me                     key is the current user
 
     Date formats:
-    YYYY
     YYYY-MM
     YYYY-MM-DD
     YYYY-MM-DDTHH
